@@ -72,4 +72,4 @@ More detail on the architecture and requirements mapping: [proptech_agent/README
 
 ---
 
-Built by [Ketevan Davitadze](https://www.linkedin.com/in/ketevan-davitadze-8507a2330)
+Final project of EduCity's 3-month programming course. Idea, architecture, backend, agents, frontend and design by [Ketevan Davitadze](https://www.linkedin.com/in/ketevan-davitadze-8507a2330).
